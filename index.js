@@ -78,12 +78,6 @@ async function start() {
     try {
         // Sesi Utama (Default)
         await sambungKeWhatsApp('default');
-        
-        // Jeda sedikit agar tidak bentrok saat startup
-        await new Promise(r => setTimeout(r, 10000));
-        
-        // Sesi Kedua
-        await sambungKeWhatsApp('kedua');
     } catch (error) {
         console.error("Error kritis saat memulai aplikasi:", error);
     }
