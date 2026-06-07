@@ -1,0 +1,74 @@
+[
+  {
+    "id": "final_farewell_hidetag",
+    "time": "16:00",
+    "days": "6",
+    "type": "group_tag_all",
+    "messageKey": "FAREWELL_FINAL_MESSAGE",
+    "description": "Final Farewell (Hidetag)",
+    "enabled": false
+  },
+  {
+    "id": "morning_reminder",
+    "time": "08:00",
+    "days": "1-5",
+    "type": "group_hidetag",
+    "messageKey": "REMINDER_MORNING",
+    "description": "Pengingat Pagi",
+    "enabled": true
+  },
+  {
+    "id": "afternoon_reminder",
+    "time": "16:00",
+    "days": "1-5",
+    "type": "group_hidetag",
+    "messageKey": "REMINDER_AFTERNOON",
+    "description": "Pengingat Sore (Pulang)",
+    "enabled": true
+  },
+  {
+    "id": "evening_reminder_1900",
+    "time": "19:00",
+    "days": "0-6",
+    "type": "nightly_reminder",
+    "messageKey": "REMINDER_1900_B",
+    "description": "Pengingat Malam 19:00",
+    "enabled": true
+  },
+  {
+    "id": "test_tagging",
+    "time": "21:50",
+    "days": "0-6",
+    "type": "nightly_reminder",
+    "messageKey": "REMINDER_2130",
+    "description": "Test Tagging Fix",
+    "enabled": true
+  },
+  {
+    "id": "evening_reminder_2100",
+    "time": "21:00",
+    "days": "0-6",
+    "type": "nightly_reminder",
+    "messageKey": "REMINDER_2130",
+    "description": "Pengingat Malam 21:30",
+    "enabled": true
+  },
+  {
+    "id": "evening_reminder_2300",
+    "time": "23:00",
+    "days": "0-6",
+    "type": "nightly_reminder_draft",
+    "messageKey": "REMINDER_2300",
+    "description": "Pengingat Malam 23:00 (Draft)",
+    "enabled": true
+  },
+  {
+    "id": "emergency_submit",
+    "time": "23:50",
+    "days": "0-6",
+    "type": "emergency_submit",
+    "messageKey": null,
+    "description": "Auto Submit (Darurat Harian)",
+    "enabled": true
+  }
+]

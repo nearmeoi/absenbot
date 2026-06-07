@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+
+# WhatsApp Session (PENTING! Jangan di-push)
+SesiWA/
+
+# User data & sessions (sensitif)
+sessions/
+users.json
+user.json
+group_id.txt
+
+# Environment
+.env
+nodemon.json
+API_KEYS_AND_STRUCTURES.md
+
+# Binaries (Gunakan package manager atau download script)
+bin/ffmpeg
+bin/ffprobe
+bin/qt-faststart
+
+# User data & sessions (sensitif)
+SesiWA/
+sessions/
+users.json
+user.json
+group_id.txt
+data/*.json
+!data/farewell_messages.json
+!data/holidays.json
+!data/scheduler_config.json
+
+# Logs & temp files
+logs/
+temp/
+*.log
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Backup files
+*.bak
+*.bak_*
+data_bak_*/
+safety_backups/
+
+# Debug files
+debug_*
+
+# Old/unused
+kemnaker.css
+data/push_subscriptions.json
+data/scheduled_reports.json
+sync-deploy.sh

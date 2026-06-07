@@ -1,0 +1,106 @@
+[
+  {
+    "timestamp": "2026-05-23T15:12:21.455Z",
+    "sender": "77481260380259@lid",
+    "jid": "77481260380259@lid",
+    "text": "ya",
+    "isGroup": false,
+    "quoted": false
+  },
+  {
+    "timestamp": "2026-05-23T15:31:15.303Z",
+    "sender": "271111237464183@lid",
+    "jid": "271111237464183@lid",
+    "text": "Ya",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-23T15:31:31.376Z",
+    "sender": "271111237464183@lid",
+    "jid": "271111237464183@lid",
+    "text": "Ya",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-25T00:52:03.058Z",
+    "sender": "226280402333874@lid",
+    "jid": "226280402333874@lid",
+    "text": "Dek",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-25T00:52:07.211Z",
+    "sender": "226280402333874@lid",
+    "jid": "226280402333874@lid",
+    "text": "Jam brpa balik?",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-25T00:52:21.752Z",
+    "sender": "226280402333874@lid",
+    "jid": "226280402333874@lid",
+    "text": "Kalo bsa balik sperti biasa ini hari sm bintang nah",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-25T00:52:43.422Z",
+    "sender": "226280402333874@lid",
+    "jid": "226280402333874@lid",
+    "text": "Krn mw ditunjukkan ke Kaprodi cara penggunaan itu VE",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-25T00:52:45.205Z",
+    "sender": "226280402333874@lid",
+    "jid": "226280402333874@lid",
+    "text": "VR",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-26T12:23:46.427Z",
+    "sender": "22518547091644@lid",
+    "jid": "22518547091644@lid",
+    "text": "ya",
+    "isGroup": false,
+    "quoted": false
+  },
+  {
+    "timestamp": "2026-05-27T00:37:45.528Z",
+    "sender": "203495667925000@lid",
+    "jid": "203495667925000@lid",
+    "text": "akmal posisi?",
+    "isGroup": false,
+    "quoted": true
+  },
+  {
+    "timestamp": "2026-05-29T13:23:26.140Z",
+    "sender": "22518547091644@lid",
+    "jid": "22518547091644@lid",
+    "text": "main do game lansung satu harian lah",
+    "isGroup": false,
+    "quoted": false
+  },
+  {
+    "timestamp": "2026-05-29T13:24:51.932Z",
+    "sender": "22518547091644@lid",
+    "jid": "22518547091644@lid",
+    "text": "k rmh mko",
+    "isGroup": false,
+    "quoted": false
+  },
+  {
+    "timestamp": "2026-05-29T13:24:54.285Z",
+    "sender": "22518547091644@lid",
+    "jid": "22518547091644@lid",
+    "text": "btp js",
+    "isGroup": false,
+    "quoted": false
+  }
+]
